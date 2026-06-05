@@ -1,0 +1,10 @@
+# Entorno virtual de Python
+.venv/
+__pycache__/
+*.pyc
+
+# como estoy trabajndo en mac,Archivos del sistema operativo Mac
+.DS_Store
+
+# Archivos temporales de Jupyter Notebooks
+.ipynb_checkpoints/

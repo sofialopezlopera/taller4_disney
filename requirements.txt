@@ -1,0 +1,7 @@
+#librerias para la ingesta en Mongo y el posterior análisis en Pandas:
+requests==2.31.0
+pymongo==4.6.1
+pandas==2.2.0
+matplotlib==3.8.2
+seaborn==0.13.2
+jupyter==1.0.0

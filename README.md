@@ -41,12 +41,12 @@ Se utilizó la API pública de Disney (**Disney API**), específicamente el endp
 
 El script implementa un sistema de paginación automática que recorre de forma consecutiva las diferentes secciones de la API de Disney. Esto garantiza la extracción exitosa de un umbral de 100 registros completos, asegurando el almacenamiento de todas sus respectivas propiedades multimedia (como películas, cortometrajes, series de televisión y videojuegos) dentro de la base de datos de manera organizada.
 
-## 🏃‍♀️ Cómo Ejecutar el Proyecto Localmente
+##  Cómo Ejecutar el Proyecto Localmente
 
 ### 1. Clonar el repositorio y preparar el entorno
 
 ```bash
-git clone <URL_DE_TU_REPOSITORIO>
+git clone https://github.com/sofialopezlopera/taller4_disney.git
 cd taller4_disney
 ```
 ### 2.Activar el Entorno Virtual 
